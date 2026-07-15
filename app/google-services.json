@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "625227966014",
+    "project_id": "focusos-e27cb",
+    "storage_bucket": "focusos-e27cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625227966014:android:9ee12bd391b4b03e9e536f",
+        "android_client_info": {
+          "package_name": "com.abhi.focusos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1HsxSM3NEqRvqGEzdNV0gnFMk0JPTiwo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
